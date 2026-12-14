@@ -36,8 +36,8 @@ const FORM    = "https://formspree.io/f/xvkrapzj";
 const EMAIL   = "scoutstudio26@gmail.com";
 const META    = "menswear / interiors<br>uk";
 const OVERLAY = "winter";
-const OVERLAY_SUB = "now in the shop";
-const CAPTION = "the winter edit";
+const OVERLAY_SUB = "the edit";
+const CAPTION = "pieces from the videos";
 /* =================================== */
 </script>
 
@@ -154,6 +154,8 @@ const CAPTION = "the winter edit";
   .row button:hover { transform: translateX(4px); }
   .msg { margin-top: 10px; font-size: 15px; font-style: italic; color: var(--muted); min-height: 1em; }
   .hp { position: absolute; left: -9999px; }
+  .ar { width: 11px; height: 11px; fill: none; stroke: currentColor; stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; display: block; }
+  .row button .ar { width: 18px; height: 14px; }
   footer {
     font-size: 14px; color: var(--muted); text-align: center;
     opacity: 0; animation: fade .8s ease 1.1s forwards;
@@ -190,7 +192,7 @@ const CAPTION = "the winter edit";
         <img src="hero.jpg" alt="" onload="this.parentNode.classList.add('has-img')" onerror="this.remove()">
         <div class="overlay"><span class="big" id="overlay"></span><span class="small" id="overlaySub"></span></div>
       </div>
-      <figcaption><span id="caption"></span><span>↗</span></figcaption>
+      <figcaption><span id="caption"></span><span><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M4 3h5v5"/></svg></span></figcaption>
     </a>
   </figure>
 
@@ -200,7 +202,7 @@ const CAPTION = "the winter edit";
     <label for="em">stay in the loop</label>
     <div class="row">
       <input id="em" type="email" name="email" placeholder="your email" required autocomplete="email">
-      <button type="submit" aria-label="sign up">→</button>
+      <button type="submit" aria-label="sign up"><svg class="ar" viewBox="0 0 16 12" aria-hidden="true"><path d="M1 6h13M9 1l5 5-5 5"/></svg></button>
     </div>
     <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
     <p class="msg" id="msg"></p>
@@ -209,7 +211,7 @@ const CAPTION = "the winter edit";
   <footer>
     <a id="email" href="#"></a>
     <a class="icon" id="tiktok" href="#" target="_blank" rel="noopener" aria-label="TikTok">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.920.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.920-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.020 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
     </a>
     <a class="icon" id="pinterest" href="#" target="_blank" rel="noopener" aria-label="Pinterest">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"/></svg>
@@ -226,7 +228,7 @@ const CAPTION = "the winter edit";
     a.style.animationDelay = (0.7 + i * 0.08) + "s";
     a.innerHTML =
       '<span class="left"><span class="num">' + String(i + 1).padStart(2, "0") +
-      '</span><span class="word"></span></span><span class="arrow">↗</span>';
+      '</span><span class="word"></span></span><span class="arrow"><svg class="ar" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M4 3h5v5"/></svg></span>';
     a.querySelector(".word").textContent = l.label;
     li.append(a); ul.append(li);
   });
